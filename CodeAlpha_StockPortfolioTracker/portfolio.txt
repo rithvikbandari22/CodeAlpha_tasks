@@ -1,0 +1,11 @@
+STOCK PORTFOLIO SUMMARY
+-----------------------
+Stock: AAPL
+Quantity: 60
+Investment: 10800
+-----------------------
+Stock: GOOGL
+Quantity: 5
+Investment: 700
+-----------------------
+Total Investment: 11500
